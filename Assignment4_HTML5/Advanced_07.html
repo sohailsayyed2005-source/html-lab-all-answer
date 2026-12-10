@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Two gradient rectangles canvas</title></head><body>
+<h1>Two gradient rectangles canvas</h1><canvas id="canvas" width="400" height="260" style="border:1px solid black"></canvas><script>const canvas=document.getElementById("canvas");const ctx=canvas.getContext("2d");let g=ctx.createLinearGradient(0,0,300,0);g.addColorStop(0,"red");g.addColorStop(1,"blue");ctx.fillStyle=g;ctx.fillRect(20,20,250,100);ctx.fillRect(20,140,250,100);</script>
+</body></html>

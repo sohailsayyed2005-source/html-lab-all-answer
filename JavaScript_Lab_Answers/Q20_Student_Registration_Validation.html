@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q20 - Student Registration Validation</title>
+</head>
+<body>
+<h2>Student Registration</h2>Name: <input id="name"><br><br>Email: <input id="email"><br><br>Mobile: <input id="mobile"><br><br><button onclick="validate()">Submit</button><p id="result"></p><script>function validate(){let n=document.getElementById('name').value,e=document.getElementById('email').value,m=document.getElementById('mobile').value;if(n==''||e==''||m==''){alert('All fields are required');return;}if(!/^[^@]+@[^@]+\.[^@]+$/.test(e)){alert('Enter valid email');return;}if(!/^[0-9]{10}$/.test(m)){alert('Enter 10 digit mobile number');return;}document.getElementById('result').innerHTML='Registration Successful';}</script>
+</body>
+</html>

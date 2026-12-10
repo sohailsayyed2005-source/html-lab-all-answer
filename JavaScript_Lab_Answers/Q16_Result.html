@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head><title>Fibonacci - Page 2</title></head>
+<body>
+<h2>First 10 Fibonacci Terms</h2>
+<textarea id="result" rows="3" cols="40"></textarea><br><br>
+<button onclick="history.back()">Back</button>
+<script>let a=0,b=1,s='';for(let i=0;i<10;i++){s+=a+' ';let c=a+b;a=b;b=c;}document.getElementById('result').value=s;</script>
+</body>
+</html>

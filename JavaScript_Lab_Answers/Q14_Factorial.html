@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q14 - Factorial</title>
+</head>
+<body>
+<h2>Factorial Calculator</h2>Enter number: <input type="number" id="num"><button onclick="factorial()">Calculate</button><p id="result"></p><script>function factorial(){let n=Number(document.getElementById('num').value),f=1;if(n<0||!Number.isInteger(n)){alert('Enter a non-negative integer');return;}for(let i=1;i<=n;i++)f*=i;document.getElementById('result').innerHTML='Factorial: '+f;}</script>
+</body>
+</html>

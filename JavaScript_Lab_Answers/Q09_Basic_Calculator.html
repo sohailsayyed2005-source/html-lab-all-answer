@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q9 - Basic Calculator</title>
+</head>
+<body>
+<h2>Calculator</h2>Number 1: <input type="number" id="a"><br><br>Number 2: <input type="number" id="b"><br><br><button onclick="calc('+')">Add</button> <button onclick="calc('-')">Subtract</button> <button onclick="calc('*')">Multiply</button> <button onclick="calc('/')">Divide</button><p id="result"></p><script>function calc(op){let a=Number(document.getElementById('a').value),b=Number(document.getElementById('b').value),r;if(op=='+')r=a+b;else if(op=='-')r=a-b;else if(op=='*')r=a*b;else if(op=='/')r=b!=0?a/b:'Cannot divide by zero';document.getElementById('result').innerHTML='Result: '+r;}</script>
+</body>
+</html>

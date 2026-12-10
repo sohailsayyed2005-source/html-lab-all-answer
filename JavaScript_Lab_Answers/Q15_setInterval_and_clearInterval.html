@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q15 - setInterval and clearInterval</title>
+</head>
+<body>
+<h2>Timer Demo</h2><p id="count">0</p><button onclick="start()">Start</button> <button onclick="stop()">Stop</button><script>let n=0,t;function start(){if(!t)t=setInterval(()=>{n++;document.getElementById('count').innerHTML=n;},1000);}function stop(){clearInterval(t);t=null;}</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q1 - Online Examination Form</title>
+</head>
+<body>
+<h2>Online Examination Form</h2><form>Student Name: <input id="name"><br><br><p>1. JavaScript is used for?</p><input type="radio" name="q1" value="A"> Styling webpages <input type="radio" name="q1" value="B"> Webpage interactivity <input type="radio" name="q1" value="C"> Database only<br><br><p>2. Which tag is used for JavaScript?</p><input type="radio" name="q2" value="A"> &lt;css&gt; <input type="radio" name="q2" value="B"> &lt;script&gt; <input type="radio" name="q2" value="C"> &lt;java&gt;<br><br><button type="button" onclick="checkResult()">Submit</button></form><p id="result"></p><script>function checkResult(){let score=0;let name=document.getElementById('name').value;if(document.querySelector('input[name="q1"]:checked')?.value=='B')score++;if(document.querySelector('input[name="q2"]:checked')?.value=='B')score++;document.getElementById('result').innerHTML='Student Name: '+name+'<br>Marks: '+score+'/2';}</script>
+</body>
+</html>

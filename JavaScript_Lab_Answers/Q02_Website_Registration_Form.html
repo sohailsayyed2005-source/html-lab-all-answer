@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q2 - Website Registration Form</title>
+</head>
+<body>
+<h2>Website Registration Form</h2>Name: <input id="name"><br><br>Email: <input type="email" id="email"><br><br>Password: <input type="password" id="password"><br><br>Mobile: <input id="mobile"><br><br><button onclick="register()">Register</button><p id="msg"></p><script>function register(){let n=document.getElementById('name').value,e=document.getElementById('email').value,p=document.getElementById('password').value,m=document.getElementById('mobile').value;if(n==''||e==''||p==''||m=='')alert('Please fill all fields');else document.getElementById('msg').innerHTML='Registration Successful! Welcome '+n;}</script>
+</body>
+</html>

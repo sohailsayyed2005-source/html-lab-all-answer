@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q19 - Arithmetic Operations</title>
+</head>
+<body>
+<h2>Arithmetic Operations</h2>Number 1: <input id="a" type="number"><br><br>Number 2: <input id="b" type="number"><br><br><button onclick="calc('+')">Add</button> <button onclick="calc('-')">Subtract</button> <button onclick="calc('*')">Multiply</button> <button onclick="calc('/')">Divide</button><p id="result"></p><script>function calc(op){let a=Number(document.getElementById('a').value),b=Number(document.getElementById('b').value),r;if(op=='+')r=a+b;else if(op=='-')r=a-b;else if(op=='*')r=a*b;else r=b!==0?a/b:'Cannot divide by zero';document.getElementById('result').innerHTML='Result: '+r;}</script>
+</body>
+</html>

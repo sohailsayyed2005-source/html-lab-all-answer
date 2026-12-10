@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q22 - Multiplication Table with Validation</title>
+</head>
+<body>
+<h2>Print Multiplication Table</h2>Enter number: <input id="num"><button onclick="printTable()">Print Table</button><br><br><textarea id="result" rows="11"></textarea><script>function printTable(){let n=document.getElementById('num').value;if(n==''||isNaN(n)){document.body.style.backgroundColor='red';alert('Enter a valid number');return;}document.body.style.backgroundColor='white';let s='';for(let i=1;i<=10;i++)s+=n+' x '+i+' = '+n*i+'\n';document.getElementById('result').value=s;}</script>
+</body>
+</html>

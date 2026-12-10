@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q17 - Dropdown Append Maximum Ten Numbers</title>
+</head>
+<body>
+<h2>Select and Append Numbers</h2><select id="num"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select><button onclick="addNum()">→</button><br><br><textarea id="result"></textarea><script>let count=0;function addNum(){if(count>=10){alert('Maximum 10 numbers allowed');return;}document.getElementById('result').value+=document.getElementById('num').value+' ';count++;}</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Q3 - Hospital Registration Form</title>
+</head>
+<body>
+<h2>Hospital Registration Form</h2>Patient Name: <input id="name"><br><br>Age: <input id="age" type="number"><br><br>Gender: <select id="gender"><option>Male</option><option>Female</option><option>Other</option></select><br><br>Phone: <input id="phone"><br><br>Address: <textarea id="address"></textarea><br><br><button onclick="register()">Register Patient</button><p id="result"></p><script>function register(){let n=document.getElementById('name').value,a=document.getElementById('age').value,p=document.getElementById('phone').value;if(n==''||a==''||p=='')alert('Please fill required fields');else document.getElementById('result').innerHTML='Patient Registered: '+n;}</script>
+</body>
+</html>
